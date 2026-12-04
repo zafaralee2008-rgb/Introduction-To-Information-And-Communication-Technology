@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StagePass Campus - Seats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>StagePass Campus</h2>
+    <div>
+      <a href="index.html">Schedule</a>
+      <a href="seats.html">Seats</a>
+      <a href="ticket.html">Ticket</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <h1>Select Your Seats</h1>
+
+    <div class="stage">STAGE</div>
+
+    <div id="seat-grid"></div>
+
+    <div class="legend">
+      <span style="color:#4caf50;">&#9632; Available</span>
+      <span style="color:#ff9800;">&#9632; Selected</span>
+      <span style="color:#999;">&#9632; Booked</span>
+    </div>
+
+    <div class="summary">
+      <h3>Booking Summary</h3>
+      <p>Price per seat: Rs. 500</p>
+      <p>Selected seats: <span id="seat-list">None</span></p>
+      <p>Number of seats: <span id="seat-count">0</span></p>
+      <p>Total: Rs. <span id="seat-total">0</span></p>
+      <button class="btn" onclick="goToTicket()">Continue to Ticket</button>
+      <p class="error" id="seat-error"></p>
+    </div>
+
+  </div>
+
+  <div class="footer">StagePass Campus - Mini Website Project</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

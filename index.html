@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StagePass Campus - Schedule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>StagePass Campus</h2>
+    <div>
+      <a href="index.html">Schedule</a>
+      <a href="seats.html">Seats</a>
+      <a href="ticket.html">Ticket</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="banner">
+      <h1>Campus Fest 2026</h1>
+      <p>Venue: FAST NUCES Main Auditorium, Karachi</p>
+      <p>Date: 20 December 2026 at 6:00 PM</p>
+      <div id="countdown"></div>
+    </div>
+
+    <div class="filters">
+      <button class="active" onclick="filterCards('All', this)">All</button>
+      <button onclick="filterCards('Music', this)">Music</button>
+      <button onclick="filterCards('Tech', this)">Tech</button>
+      <button onclick="filterCards('Drama', this)">Drama</button>
+    </div>
+
+    <div class="cards">
+
+      <div class="card" data-category="Music">
+        <h3>Acoustic Night</h3>
+        <p>Time: 6:00 PM - 7:00 PM</p>
+        <span class="tag">Music</span>
+      </div>
+
+      <div class="card" data-category="Tech">
+        <h3>Robotics Showcase</h3>
+        <p>Time: 7:00 PM - 8:00 PM</p>
+        <span class="tag">Tech</span>
+      </div>
+
+      <div class="card" data-category="Drama">
+        <h3>Stage Play: The Last Bus</h3>
+        <p>Time: 8:00 PM - 9:00 PM</p>
+        <span class="tag">Drama</span>
+      </div>
+
+      <div class="card" data-category="Music">
+        <h3>Battle of the Bands</h3>
+        <p>Time: 9:00 PM - 10:00 PM</p>
+        <span class="tag">Music</span>
+      </div>
+
+      <div class="card" data-category="Tech">
+        <h3>Hackathon Demo Day</h3>
+        <p>Time: 10:00 PM - 11:00 PM</p>
+        <span class="tag">Tech</span>
+      </div>
+
+      <div class="card" data-category="Drama">
+        <h3>Stand-up Comedy</h3>
+        <p>Time: 11:00 PM - 12:00 AM</p>
+        <span class="tag">Drama</span>
+      </div>
+
+    </div>
+
+    <p style="text-align:center; margin-top:25px;">
+      <a class="btn" href="seats.html">Book Your Seats</a>
+    </p>
+
+  </div>
+
+  <div class="footer">StagePass Campus - Mini Website Project</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StagePass Campus - Ticket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>StagePass Campus</h2>
+    <div>
+      <a href="index.html">Schedule</a>
+      <a href="seats.html">Seats</a>
+      <a href="ticket.html">Ticket</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <h1>Get Your Digital Ticket</h1>
+
+    <div class="form-box">
+      <p>Seats: <b id="info-seats">None</b></p>
+      <p>Total Price: <b>Rs. <span id="info-total">0</span></b></p>
+
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label>Roll Number</label>
+      <input type="text" id="roll" placeholder="e.g. 26k-3117">
+
+      <label>Department</label>
+      <input type="text" id="dept" placeholder="e.g. Computer Science">
+
+      <p class="error" id="form-error"></p>
+
+      <button class="btn" onclick="makeTicket()">Generate Ticket</button>
+    </div>
+
+    <div id="ticket">
+      <h2>StagePass Campus - Event Pass</h2>
+      <p><b>Event:</b> Campus Fest 2026</p>
+      <p><b>Venue:</b> FAST NUCES Main Auditorium, Karachi</p>
+      <p><b>Date:</b> 20 December 2026, 6:00 PM</p>
+      <hr>
+      <p><b>Name:</b> <span id="t-name"></span></p>
+      <p><b>Roll Number:</b> <span id="t-roll"></span></p>
+      <p><b>Department:</b> <span id="t-dept"></span></p>
+      <p><b>Seats:</b> <span id="t-seats"></span></p>
+      <p><b>Total Paid:</b> Rs. <span id="t-total"></span></p>
+      <p><b>Ticket ID:</b> <span id="t-id"></span></p>
+      <p class="no-print" style="text-align:center;">
+        <button class="btn" onclick="window.print()">Print Ticket</button>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer">StagePass Campus - Mini Website Project</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
